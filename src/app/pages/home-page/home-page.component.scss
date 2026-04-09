@@ -1,0 +1,50 @@
+.home-overview {
+  padding-top: 0;
+}
+
+.overview-shell {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 1.5rem;
+  padding: 1.6rem;
+  border-radius: var(--radius-xl);
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.overview-grid {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.overview-actions {
+  display: flex;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.overview-card {
+  padding: 1rem 1.1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.05);
+
+  p {
+    color: var(--text-muted);
+    line-height: 1.7;
+    font-size: 0.9rem;
+  }
+}
+
+.overview-kicker {
+  display: inline-flex;
+  margin-bottom: 0.55rem;
+  font-family: "Space Mono", monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}

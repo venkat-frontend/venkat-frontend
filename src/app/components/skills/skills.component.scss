@@ -1,19 +1,31 @@
-.skills { background: var(--bg); }
+.skills {
+  background: transparent;
+}
 
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
-  @media (max-width: 900px) { grid-template-columns: 1fr; }
+  margin-top: 2rem;
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
 }
 
 .skill-card {
   background: var(--card-bg);
   border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
   padding: 2rem;
-  transition: border-color 0.3s;
+  transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+  box-shadow: var(--shadow-card);
 
-  &:hover { border-color: var(--accent); }
+  &:hover {
+    border-color: var(--border-strong);
+    transform: translateY(-6px);
+    box-shadow: 0 24px 44px rgba(4, 10, 27, 0.28);
+  }
 }
 
 .card-header {
@@ -23,12 +35,21 @@
   margin-bottom: 1.75rem;
 
   .card-icon {
-    font-size: 1.4rem;
-    color: var(--accent);
+    width: 2.8rem;
+    height: 2.8rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background: linear-gradient(135deg, var(--accent-glow), var(--accent-2-glow));
+    border: 1px solid var(--border);
+    font-family: "Space Mono", monospace;
+    font-size: 0.82rem;
+    color: var(--text);
   }
 
   h3 {
-    font-family: 'Space Mono', monospace;
+    font-family: "Space Mono", monospace;
     font-size: 0.85rem;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -36,12 +57,15 @@
   }
 }
 
-.skill-item { margin-bottom: 1.25rem; }
+.skill-item {
+  margin-bottom: 1.25rem;
+}
 
 .skill-meta {
   display: flex;
   justify-content: space-between;
-  margin-bottom: 0.4rem;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 .skill-name {
@@ -50,19 +74,21 @@
 }
 
 .skill-pct {
-  font-family: 'Space Mono', monospace;
+  font-family: "Space Mono", monospace;
   font-size: 0.7rem;
   color: var(--accent);
 }
 
 .skill-bar {
-  height: 3px;
-  background: var(--border);
+  height: 0.55rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
   overflow: hidden;
 }
 
 .skill-fill {
   height: 100%;
   background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  border-radius: 999px;
   transition: width 1.2s ease;
 }

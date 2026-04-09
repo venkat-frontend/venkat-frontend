@@ -1,59 +1,53 @@
+import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-blog',
+  standalone: true,
+  imports: [CommonModule],
   templateUrl: './blog.component.html',
   styleUrls: ['./blog.component.scss']
 })
 export class BlogComponent {
+  valuePoints = [
+    'Enterprise Angular delivery for analytics and reporting products',
+    'Performance-focused UI systems for large datasets and virtual scrolling',
+    'Reusable dashboard, table, chart, and export frameworks',
+    'Cross-team execution with product, backend, QA, and production support'
+  ];
+
   posts = [
     {
-      title: 'Angular Signals: A Deep Dive into Reactive State',
-      excerpt: 'Explore how Angular Signals redefine reactivity, offer finer-grained change detection, and simplify state management compared to RxJS.',
-      date: 'Dec 12, 2024',
-      readTime: '8 min read',
+      title: 'Large-scale data rendering in Angular',
+      excerpt: 'Building Angular tables for 100K+ record workflows requires careful rendering strategy, virtual scrolling, and smarter DOM updates.',
+      date: 'Core strength',
+      readTime: 'Performance',
       tag: 'Angular',
-      accent: '#00d4ff'
+      accent: '#67e8f9'
     },
     {
-      title: 'Building a Design System That Actually Scales',
-      excerpt: 'Lessons learned from building and maintaining a component library used by 5 teams — token architecture, versioning, and documentation.',
-      date: 'Nov 3, 2024',
-      readTime: '11 min read',
-      tag: 'Design Systems',
-      accent: '#7c3aed'
+      title: 'Analytical dashboards and reusable widget systems',
+      excerpt: 'Reusable dashboard architecture reduces duplication and gives product teams a faster path to consistent enterprise UI delivery.',
+      date: 'Core strength',
+      readTime: 'Architecture',
+      tag: 'Dashboard',
+      accent: '#8b5cf6'
     },
     {
-      title: 'CSS Container Queries: The Layout Revolution',
-      excerpt: 'Container queries are finally here. How they differ from media queries, when to use them, and real-world patterns for component-driven design.',
-      date: 'Oct 18, 2024',
-      readTime: '6 min read',
-      tag: 'CSS',
-      accent: '#00d4ff'
+      title: 'D3.js charts and Google Maps for enterprise analytics',
+      excerpt: 'Built charting experiences including pie, donut, filled donut, horizontal bar, vertical bar, and EP curve visualizations alongside geospatial product workflows.',
+      date: 'Core strength',
+      readTime: 'Visualization',
+      tag: 'D3.js',
+      accent: '#f973b8'
     },
     {
-      title: 'TypeScript Utility Types You\'re Probably Not Using',
-      excerpt: 'From Partial to Infer — a practical guide to TypeScript\'s lesser-known utility types that will clean up your code dramatically.',
-      date: 'Sep 5, 2024',
-      readTime: '9 min read',
-      tag: 'TypeScript',
-      accent: '#7c3aed'
-    },
-    {
-      title: 'Web Performance: The Metrics That Actually Matter',
-      excerpt: 'INP, CLS, LCP — decode Core Web Vitals and learn what actually impacts real user experience and search rankings in 2024.',
-      date: 'Aug 22, 2024',
-      readTime: '7 min read',
-      tag: 'Performance',
-      accent: '#00d4ff'
-    },
-    {
-      title: 'RxJS Patterns for Complex Angular Applications',
-      excerpt: 'Practical RxJS operator combinations, error handling strategies, and state management patterns for enterprise Angular apps.',
-      date: 'Jul 14, 2024',
-      readTime: '12 min read',
-      tag: 'RxJS',
-      accent: '#7c3aed'
+      title: 'AI-assisted productivity for frontend engineering',
+      excerpt: 'I use GitHub Copilot, ChatGPT, and Claude to accelerate debugging, refactoring, documentation, and component scaffolding.',
+      date: 'Core strength',
+      readTime: 'AI Workflow',
+      tag: 'Productivity',
+      accent: '#67e8f9'
     }
   ];
 }

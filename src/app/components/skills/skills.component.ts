@@ -1,43 +1,47 @@
+import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-skills',
+  standalone: true,
+  imports: [CommonModule],
   templateUrl: './skills.component.html',
   styleUrls: ['./skills.component.scss']
 })
 export class SkillsComponent {
   categories = [
     {
-      title: 'Frontend',
-      icon: '◈',
+      title: 'Frontend Core',
+      icon: 'NG',
       skills: [
-        { name: 'Angular', level: 92 },
-        { name: 'React', level: 85 },
-        { name: 'TypeScript', level: 90 },
-        { name: 'SCSS / CSS', level: 95 },
-        { name: 'RxJS', level: 80 },
+        { name: 'Angular 12+', level: 96 },
+        { name: 'TypeScript', level: 94 },
+        { name: 'JavaScript (ES6+)', level: 92 },
+        { name: 'RxJS', level: 91 },
+        { name: 'HTML5 / CSS3 / SCSS', level: 95 },
       ]
     },
     {
-      title: 'Tools & Workflow',
-      icon: '⬡',
+      title: 'UI Engineering',
+      icon: 'UI',
       skills: [
-        { name: 'Git / GitHub', level: 88 },
-        { name: 'Webpack / Vite', level: 78 },
-        { name: 'Jest / Testing', level: 75 },
-        { name: 'Figma', level: 80 },
-        { name: 'Docker basics', level: 60 },
+        { name: 'PrimeNG / Angular Material / Bootstrap', level: 90 },
+        { name: 'D3.js visualizations', level: 88 },
+        { name: 'Google Maps API overlays', level: 86 },
+        { name: 'Virtual scrolling and dynamic tables', level: 93 },
+        { name: 'ExcelJS / drag-drop UI systems', level: 89 },
       ]
     },
     {
-      title: 'Backend / Other',
-      icon: '◇',
+      title: 'Architecture & Delivery',
+      icon: 'SYS',
       skills: [
-        { name: 'Node.js', level: 70 },
-        { name: 'REST APIs', level: 85 },
-        { name: 'GraphQL', level: 65 },
-        { name: 'Firebase', level: 72 },
-        { name: 'PostgreSQL', level: 60 },
+        { name: 'Reusable component design', level: 94 },
+        { name: 'OnPush and performance optimization', level: 92 },
+        { name: 'Lazy loading and modular architecture', level: 89 },
+        { name: 'REST APIs / async data flows', level: 87 },
+        { name: 'Node.js and AWS Lambda exposure', level: 76 },
+        { name: 'Agile, debugging, production support', level: 91 },
       ]
     }
   ];

@@ -3,29 +3,42 @@
     <div class="about-grid">
       <div class="about-left">
         <div class="about-image-wrap">
-          <div class="image-placeholder">
-            <span>VK</span>
+          <div class="image-placeholder glass-panel">
+            <div class="portrait-ring"></div>
+            <div class="portrait-copy">
+              <span class="mini-label">Senior Frontend Engineer</span>
+              <span class="monogram">VY</span>
+              <p>Angular, UI performance, data visualization, and enterprise dashboard systems.</p>
+            </div>
           </div>
           <div class="image-accent"></div>
         </div>
       </div>
       <div class="about-right">
-        <p class="section-label">About Me</p>
-        <h2 class="section-title">Crafting the Web,<br>One Component at a Time</h2>
+        <p class="section-label">Professional Summary</p>
+        <h2 class="section-title">4+ years building scalable Angular platforms for high-impact enterprise workflows.</h2>
         <div class="section-divider"></div>
         <p class="about-text">
-          Hey! I'm <strong>Venkat</strong>, a frontend developer passionate about building fast,
-          accessible, and visually stunning web applications. I specialise in Angular and React ecosystems,
-          with a strong eye for UI/UX design principles.
+          I am <strong>Venkateswarlu Yamala</strong>, a Senior Frontend Engineer currently working at
+          <strong> EigenRisk</strong>, where I build UI systems for risk analytics and catastrophe modeling products.
+          My core strength is creating scalable Angular applications that stay fast, stable, and maintainable even with
+          large data volumes and complex reporting requirements.
         </p>
         <p class="about-text">
-          When I'm not pushing pixels, I'm exploring new design systems, contributing to open-source,
-          or writing about the craft of frontend development.
+          I specialize in enterprise UI engineering with Angular, TypeScript, JavaScript, and RxJS, with strong hands-on
+          experience in D3.js visualizations, Google Maps overlays, virtual scrolling, reusable dashboard architectures,
+          configurable reporting flows, and supporting backend-facing fixes with Node.js and AWS Lambda exposure.
         </p>
+        <div class="about-highlights">
+          <div class="highlight-card glass-panel" *ngFor="let item of highlights">
+            <span class="highlight-value">{{ item.value }}</span>
+            <p>{{ item.label }}</p>
+          </div>
+        </div>
         <div class="about-tags">
           <span *ngFor="let tag of tags" class="tag">{{ tag }}</span>
         </div>
-        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        <a href="#contact" class="btn btn-primary">Discuss an Opportunity</a>
       </div>
     </div>
   </div>

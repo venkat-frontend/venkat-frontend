@@ -1,8 +1,15 @@
 <section class="blog" id="blog">
   <div class="container">
-    <p class="section-label">Writing</p>
-    <h2 class="section-title">Latest Articles</h2>
+    <p class="section-label">Specializations</p>
+    <h2 class="section-title">The areas where I bring the most technical value.</h2>
     <div class="section-divider"></div>
+    <div class="value-strip">
+      <span class="value-pill" *ngFor="let point of valuePoints">{{ point }}</span>
+    </div>
+    <p class="section-copy">
+      This section reflects real engineering strengths from my resume: performance-heavy Angular work, reusable UI systems,
+      analytical visualization, and AI-assisted engineering productivity.
+    </p>
 
     <div class="blog-grid">
       <article class="blog-card" *ngFor="let post of posts; let i = index" [class.featured]="i === 0">
@@ -13,15 +20,7 @@
         <div class="blog-accent-line" [style.background]="post.accent"></div>
         <h3 class="blog-title">{{ post.title }}</h3>
         <p class="blog-excerpt">{{ post.excerpt }}</p>
-        <a href="#" class="blog-read">
-          Read Article
-          <span class="arrow">→</span>
-        </a>
       </article>
-    </div>
-
-    <div class="blog-footer">
-      <a href="#" class="btn btn-outline">View All Posts →</a>
     </div>
   </div>
 </section>
