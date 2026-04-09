@@ -8,49 +8,19 @@ import { Component } from '@angular/core';
 export class ExperienceComponent {
   jobs = [
     {
-      company: 'TechCorp Solutions',
-      role: 'Senior Frontend Developer',
-      period: 'Jan 2023 – Present',
+      company: 'EigenRisk | Bangalore / Remote',
+      role: 'Senior Software Engineer - Frontend',
+      period: 'Jan 2022 - Present',
       type: 'Full-time',
       bullets: [
-        'Led migration of legacy AngularJS app to Angular 16, reducing load time by 60%',
-        'Built reusable design system with 40+ components used across 5 product teams',
-        'Mentored 3 junior developers and conducted weekly code reviews',
-        'Improved Lighthouse performance score from 58 → 94 across all modules'
-      ]
-    },
-    {
-      company: 'Pixel Studio',
-      role: 'Frontend Developer',
-      period: 'Jun 2021 – Dec 2022',
-      type: 'Full-time',
-      bullets: [
-        'Developed 12+ client websites using React and Next.js with CMS integration',
-        'Implemented CI/CD pipeline using GitHub Actions reducing deployment time by 40%',
-        'Collaborated closely with designers converting Figma specs to pixel-perfect UI',
-        'Integrated REST and GraphQL APIs for dynamic content rendering'
-      ]
-    },
-    {
-      company: 'StartupXYZ',
-      role: 'Junior Frontend Developer',
-      period: 'Aug 2020 – May 2021',
-      type: 'Full-time',
-      bullets: [
-        'Built responsive landing pages and product dashboards from scratch',
-        'Worked in Agile sprints and contributed to sprint planning and retrospectives',
-        'Introduced SCSS architecture (BEM) improving CSS maintainability significantly',
-      ]
-    },
-    {
-      company: 'Freelance',
-      role: 'Web Developer',
-      period: '2019 – 2020',
-      type: 'Contract',
-      bullets: [
-        'Designed and developed 8 websites for local businesses and startups',
-        'Handled client communication, scoping, and delivery end-to-end',
-        'Provided ongoing maintenance, SEO optimisation, and performance tuning'
+        'Built high-performance reusable Angular table frameworks supporting 100K+ record workflows, dynamic columns, sorting, pagination, drag-drop reordering, and virtual scrolling.',
+        'Improved large dataset rendering responsiveness by around 40 percent through OnPush change detection, optimized DOM updates, and lazy rendering strategies.',
+        'Designed configurable dashboard widgets and reusable UI systems that reduced repeated feature development effort across modules.',
+        'Built interactive EP curve charts and analytical visualizations using D3.js for catastrophe risk interpretation.',
+        'Developed Google Maps-based geospatial overlays and hazard event visualization workflows for exposure footprint analysis.',
+        'Led Angular refactoring and modularization initiatives, converting legacy components into scalable and maintainable architecture.',
+        'Delivered an Excel export engine using ExcelJS with rich formatting, hyperlinks, and multi-sheet reporting support.',
+        'Solved multiple client-blocking issues during Angular migration and contributed to AWS Lambda and Node.js backend fixes for analytics modules.'
       ]
     }
   ];

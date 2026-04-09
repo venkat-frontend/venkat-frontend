@@ -1,33 +1,34 @@
 <section class="contact" id="contact">
   <div class="container">
-    <p class="section-label">Get In Touch</p>
-    <h2 class="section-title">Let's Work Together</h2>
+    <p class="section-label">Contact</p>
+    <h2 class="section-title">Open to senior Angular and UI platform opportunities.</h2>
     <div class="section-divider"></div>
 
     <div class="contact-grid">
       <div class="contact-left">
         <p class="contact-intro">
-          I'm currently open to new opportunities — freelance projects, full-time roles,
-          or interesting collaborations. Drop a message and I'll get back within 24 hours.
+          I am currently open to Senior Frontend Engineer, Angular Lead, and UI Platform Engineer roles.
+          If your team is building enterprise products that need scalable Angular architecture, performant data-heavy UI,
+          or stronger frontend systems, I would be glad to connect.
         </p>
 
         <div class="social-list">
-          <a *ngFor="let s of socials" [href]="s.href" class="social-item">
+          <a *ngFor="let s of socials" [href]="s.href" class="social-item glass-panel">
             <div class="social-icon">{{ s.icon }}</div>
             <div class="social-info">
               <span class="social-label">{{ s.label }}</span>
               <span class="social-handle">{{ s.handle }}</span>
             </div>
-            <span class="social-arrow">→</span>
+            <span class="social-arrow">&rarr;</span>
           </a>
         </div>
       </div>
 
-      <div class="contact-right">
+      <div class="contact-right glass-panel">
         <div *ngIf="submitted" class="success-msg">
-          <span class="success-icon">✓</span>
-          <h3>Message Sent!</h3>
-          <p>Thanks for reaching out. I'll get back to you soon.</p>
+          <span class="success-icon">&#10003;</span>
+          <h3>Message Sent</h3>
+          <p>Thanks for reaching out. I will get back to you soon.</p>
           <button class="btn btn-outline" (click)="submitted = false">Send Another</button>
         </div>
 
@@ -54,21 +55,21 @@
           <div class="form-group">
             <label for="subject">Subject</label>
             <input id="subject" name="subject" type="text" [(ngModel)]="model.subject"
-              placeholder="What's this about?" />
+              placeholder="Role, team, or project" />
           </div>
 
           <div class="form-group">
             <label for="message">Message *</label>
             <textarea id="message" name="message" [(ngModel)]="model.message"
-              required rows="5" placeholder="Tell me about your project..."
+              required rows="5" placeholder="Tell me about the Angular, dashboard, reporting, or UI platform work you want to discuss..."
               #msgField="ngModel"
               [class.invalid]="msgField.invalid && msgField.touched"></textarea>
             <span class="error" *ngIf="msgField.invalid && msgField.touched">Required</span>
           </div>
 
           <button type="submit" class="btn btn-primary submit-btn" [disabled]="sending">
-            <span *ngIf="!sending">Send Message →</span>
-            <span *ngIf="sending" class="spinner">Sending…</span>
+            <span *ngIf="!sending">Send Message &rarr;</span>
+            <span *ngIf="sending" class="spinner">Sending...</span>
           </button>
         </form>
       </div>

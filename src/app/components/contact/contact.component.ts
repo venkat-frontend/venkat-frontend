@@ -13,16 +13,16 @@ export class ContactComponent {
   model = { name: '', email: '', subject: '', message: '' };
 
   socials = [
-    { label: 'GitHub', handle: '@venkat', href: '#', icon: 'GH' },
-    { label: 'LinkedIn', handle: 'Venkat K', href: '#', icon: 'IN' },
-    { label: 'Twitter / X', handle: '@venkatdev', href: '#', icon: 'X' },
-    { label: 'Email', handle: 'venkat@email.com', href: 'mailto:venkat@email.com', icon: '✉' },
+    { label: 'Phone', handle: '+91 8500155244', href: 'tel:+918500155244', icon: 'PH' },
+    { label: 'Email', handle: 'yamalavenkateswarlu1999@gmail.com', href: 'mailto:yamalavenkateswarlu1999@gmail.com', icon: 'EM' },
+    { label: 'Location', handle: 'Hyderabad / Bangalore, India', href: '#contact', icon: 'IN' },
+    { label: 'Preferred roles', handle: 'Senior Frontend Engineer / Angular Lead / UI Platform Engineer', href: '#home', icon: 'JR' },
   ];
 
   onSubmit(form: NgForm) {
     if (form.invalid) return;
     this.sending = true;
-    // Simulate async send
+
     setTimeout(() => {
       this.sending = false;
       this.submitted = true;
