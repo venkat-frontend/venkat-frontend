@@ -1,0 +1,27 @@
+<section class="blog" id="blog">
+  <div class="container">
+    <p class="section-label">Writing</p>
+    <h2 class="section-title">Latest Articles</h2>
+    <div class="section-divider"></div>
+
+    <div class="blog-grid">
+      <article class="blog-card" *ngFor="let post of posts; let i = index" [class.featured]="i === 0">
+        <div class="blog-top">
+          <span class="blog-tag" [style.color]="post.accent" [style.borderColor]="post.accent">{{ post.tag }}</span>
+          <span class="blog-meta">{{ post.date }} · {{ post.readTime }}</span>
+        </div>
+        <div class="blog-accent-line" [style.background]="post.accent"></div>
+        <h3 class="blog-title">{{ post.title }}</h3>
+        <p class="blog-excerpt">{{ post.excerpt }}</p>
+        <a href="#" class="blog-read">
+          Read Article
+          <span class="arrow">→</span>
+        </a>
+      </article>
+    </div>
+
+    <div class="blog-footer">
+      <a href="#" class="btn btn-outline">View All Posts →</a>
+    </div>
+  </div>
+</section>

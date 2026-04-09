@@ -1,0 +1,32 @@
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-left">
+        <div class="about-image-wrap">
+          <div class="image-placeholder">
+            <span>VK</span>
+          </div>
+          <div class="image-accent"></div>
+        </div>
+      </div>
+      <div class="about-right">
+        <p class="section-label">About Me</p>
+        <h2 class="section-title">Crafting the Web,<br>One Component at a Time</h2>
+        <div class="section-divider"></div>
+        <p class="about-text">
+          Hey! I'm <strong>Venkat</strong>, a frontend developer passionate about building fast,
+          accessible, and visually stunning web applications. I specialise in Angular and React ecosystems,
+          with a strong eye for UI/UX design principles.
+        </p>
+        <p class="about-text">
+          When I'm not pushing pixels, I'm exploring new design systems, contributing to open-source,
+          or writing about the craft of frontend development.
+        </p>
+        <div class="about-tags">
+          <span *ngFor="let tag of tags" class="tag">{{ tag }}</span>
+        </div>
+        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+      </div>
+    </div>
+  </div>
+</section>

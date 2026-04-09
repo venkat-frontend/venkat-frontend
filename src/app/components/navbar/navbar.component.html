@@ -1,0 +1,21 @@
+<nav class="navbar" [class.scrolled]="scrolled">
+  <div class="container nav-inner">
+    <a href="#" class="nav-logo">V<span class="accent">.</span></a>
+
+    <ul class="nav-links" [class.open]="menuOpen">
+      <li *ngFor="let link of navLinks">
+        <a [href]="link.href" (click)="closeMenu()">{{ link.label }}</a>
+      </li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" (click)="toggleTheme()" [attr.aria-label]="isDark ? 'Switch to light' : 'Switch to dark'">
+        <span class="icon">{{ isDark ? '☀' : '◑' }}</span>
+      </button>
+      <a href="#contact" class="btn btn-primary hide-mobile">Hire Me</a>
+      <button class="hamburger" (click)="toggleMenu()" [class.active]="menuOpen">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>

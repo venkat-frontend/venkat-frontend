@@ -1,0 +1,29 @@
+<section class="projects" id="projects">
+  <div class="container">
+    <p class="section-label">My Work</p>
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="section-divider"></div>
+
+    <div class="filter-bar">
+      <button *ngFor="let f of filters" class="filter-btn" [class.active]="activeFilter === f" (click)="setFilter(f)">{{ f }}</button>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card" *ngFor="let p of filtered">
+        <div class="project-header">
+          <span class="project-year">{{ p.year }}</span>
+          <div class="project-links">
+            <a [href]="p.github" title="GitHub" class="icon-link">GH</a>
+            <a [href]="p.link" title="Live" class="icon-link">↗</a>
+          </div>
+        </div>
+        <div class="project-accent-bar" [style.background]="p.accent"></div>
+        <h3 class="project-title">{{ p.title }}</h3>
+        <p class="project-desc">{{ p.desc }}</p>
+        <div class="project-tags">
+          <span *ngFor="let t of p.tags" class="tag">{{ t }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
