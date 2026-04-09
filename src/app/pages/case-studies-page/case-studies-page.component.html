@@ -1,0 +1,53 @@
+<section class="page-hero">
+  <div class="container">
+    <p class="section-label">Case Studies</p>
+    <h1 class="section-title">Detailed stories behind the systems I built, the problems they solved, and the impact they created.</h1>
+    <p class="section-copy">
+      This page is where the personal website starts to feel deeper than a resume. Each case study explains the business need,
+      the technical approach, and the frontend value delivered in real enterprise product work.
+    </p>
+  </div>
+</section>
+
+<section class="case-studies">
+  <div class="container">
+    <div class="case-list">
+      <article class="case-card glass-panel" *ngFor="let item of caseStudies" [style.--case-accent]="item.accent">
+        <div class="case-top">
+          <span class="case-category">{{ item.category }}</span>
+          <span class="case-line"></span>
+        </div>
+
+        <div class="case-head">
+          <h2>{{ item.title }}</h2>
+          <p>{{ item.summary }}</p>
+        </div>
+
+        <div class="case-grid">
+          <div class="case-block">
+            <span class="block-label">Challenge</span>
+            <p>{{ item.challenge }}</p>
+          </div>
+
+          <div class="case-block">
+            <span class="block-label">Approach</span>
+            <ul>
+              <li *ngFor="let point of item.approach">{{ point }}</li>
+            </ul>
+          </div>
+
+          <div class="case-block">
+            <span class="block-label">Impact</span>
+            <ul>
+              <li *ngFor="let point of item.impact">{{ point }}</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="case-stack">
+          <span *ngFor="let tech of item.stack">{{ tech }}</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
